@@ -12,6 +12,7 @@ public class MainPage {
     private final SelenideElement ajaxDataButton = $x("//a[@href='/ajax']");
     private final SelenideElement clientSideDelayButton = $x("//a[@href='/clientdelay']");
     private final SelenideElement clickButton = $x("//a[@href='/click']");
+    private final SelenideElement textInputButton = $x("//a[@href='/textinput']");
 
     public DynamicIDPage openDynamicIDPage(){
         dynamicIDButton.click();
@@ -46,5 +47,10 @@ public class MainPage {
     public ClickPage openClickPage() {
         clickButton.click();
         return new ClickPage();
+    }
+
+    public TextInputPage openTextInputPage() {
+        textInputButton.click();
+        return new TextInputPage();
     }
 }
